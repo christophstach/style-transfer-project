@@ -1,5 +1,8 @@
 # style-transfer-project
 
+Neural style transfer and fast neural style transfer in PyTorch, written for my
+bachelor thesis ([thesis source](https://github.com/christophstach/style-transfer-bachelor-thesis)).
+
 Prerequisites:
 
  - python3.6
